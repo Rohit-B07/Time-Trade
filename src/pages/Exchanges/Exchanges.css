@@ -1,0 +1,372 @@
+/* ============================================================
+   TimeTrade — My Exchanges Page Styles
+   ============================================================ */
+
+.exchanges-page {
+  padding-top: calc(var(--navbar-height) + var(--space-8));
+  padding-bottom: var(--space-20);
+  background: var(--color-neutral-50);
+  min-height: calc(100vh - 200px);
+}
+
+.exchanges-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.exchanges-title {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-bold);
+  color: var(--color-neutral-900);
+}
+
+.exchanges-subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-500);
+  margin-top: 2px;
+}
+
+.exchanges-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.role-filter-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  background: var(--color-white);
+  padding: 3px;
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+}
+
+.role-filter-label {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-500);
+  padding-left: var(--space-2);
+  padding-right: var(--space-1);
+}
+
+.role-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  border-radius: var(--radius-md);
+  color: var(--color-neutral-600);
+  transition: all var(--transition-fast);
+}
+
+.role-btn:hover {
+  color: var(--color-primary-700);
+}
+
+.role-btn--active {
+  background: var(--color-primary-800);
+  color: var(--color-white);
+}
+
+.role-btn--active:hover {
+  color: var(--color-white);
+}
+
+/* Exchanges List */
+.exchanges-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.exchange-card {
+  padding: var(--space-5);
+  background: var(--color-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+}
+
+.exchange-card__grid {
+  display: grid;
+  grid-template-columns: 2fr 1.4fr 1fr 1.6fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+/* 1. Skill */
+.exchange-card__skill {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.exchange-card__skill-img {
+  width: 68px;
+  height: 68px;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.exchange-card__category {
+  font-size: var(--text-xs);
+  color: var(--color-primary-700);
+  font-weight: var(--weight-semibold);
+  display: block;
+}
+
+.exchange-card__title {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  color: var(--color-neutral-900);
+  margin: 2px 0 var(--space-1);
+}
+
+.exchange-card__title a:hover {
+  color: var(--color-primary-700);
+}
+
+.role-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-sm);
+  font-weight: var(--weight-medium);
+}
+
+.role-tag--learning {
+  background: var(--color-info-bg);
+  color: #1E40AF;
+}
+
+.role-tag--teaching {
+  background: var(--color-primary-50);
+  color: var(--color-primary-800);
+}
+
+/* 2. Partner */
+.partner-label {
+  display: block;
+  font-size: 11px;
+  color: var(--color-neutral-400);
+  text-transform: uppercase;
+  margin-bottom: var(--space-1);
+}
+
+.partner-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.partner-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+}
+
+.partner-name {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--color-neutral-800);
+}
+
+.partner-college {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--color-neutral-500);
+}
+
+/* 3. Metrics */
+.exchange-card__metrics {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.metric-box {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--color-neutral-600);
+}
+
+.metric-box--credit {
+  color: var(--color-primary-700);
+}
+
+/* 4. Status Column */
+.exchange-card__status-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+
+.status-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.status-date {
+  font-size: 11px;
+  color: var(--color-neutral-400);
+}
+
+.action-buttons-group {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.waiting-notice {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-500);
+  font-style: italic;
+  text-align: right;
+}
+
+.review-cta-btn {
+  background: var(--color-warning-bg);
+  border-color: #FDE68A;
+  color: #92400E;
+}
+
+.review-cta-btn:hover {
+  background: #FEF3C7;
+}
+
+.reviewed-check {
+  font-size: var(--text-xs);
+  color: var(--color-success);
+  font-weight: var(--weight-medium);
+}
+
+/* Slots Proposal Panel (Teacher Acceptance) */
+.slots-proposal-panel {
+  margin-top: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background: rgba(99, 102, 241, 0.04);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: var(--radius-lg);
+}
+
+.slots-proposal-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin: 0 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.slots-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.slot-choice-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 0.82rem;
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.slot-choice-btn:hover {
+  border-color: var(--primary);
+  background: rgba(99, 102, 241, 0.1);
+}
+
+/* Confirmed Schedule Callout */
+.confirmed-schedule-callout {
+  margin-top: var(--space-3);
+  padding: 8px 12px;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #10b981;
+}
+
+/* Expiry Countdown Indicator */
+.expiry-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.expiry-indicator--active {
+  background: rgba(234, 179, 8, 0.12);
+  color: #ca8a04;
+}
+
+.expiry-indicator--expired {
+  background: rgba(239, 68, 68, 0.12);
+  color: #ef4444;
+}
+
+/* Note snippet */
+.exchange-card__message {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-neutral-100);
+  font-size: var(--text-xs);
+  color: var(--color-neutral-600);
+  font-style: italic;
+}
+
+.exchange-card__message svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--color-neutral-400);
+}
+
+@media (max-width: 960px) {
+  .exchange-card__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .exchange-card__status-col {
+    align-items: flex-start;
+  }
+
+  .status-wrap {
+    align-items: flex-start;
+  }
+}

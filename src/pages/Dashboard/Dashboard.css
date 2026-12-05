@@ -1,0 +1,387 @@
+/* ============================================================
+   TimeTrade — Dashboard Page Styles
+   ============================================================ */
+
+.dashboard-page {
+  padding-top: calc(var(--navbar-height) + var(--space-8));
+  padding-bottom: var(--space-20);
+  background: var(--color-neutral-50);
+}
+
+.dashboard-welcome {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-8);
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.welcome-title {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-bold);
+  color: var(--color-neutral-900);
+}
+
+.welcome-sub {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-600);
+  margin-top: 2px;
+}
+
+.welcome-actions {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+/* Metric Cards */
+.dashboard-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.metric-card {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--color-white);
+}
+
+.metric-card--highlight {
+  background: linear-gradient(135deg, var(--color-primary-900) 0%, var(--color-primary-800) 100%);
+  color: var(--color-white);
+  border-color: var(--color-primary-700);
+}
+
+.metric-card--highlight .metric-card__label,
+.metric-card--highlight .metric-card__unit,
+.metric-card--highlight .metric-card__footer {
+  color: var(--color-primary-100);
+}
+
+.metric-card--highlight .metric-card__big-value {
+  color: var(--color-white);
+}
+
+.metric-card--highlight .metric-card__icon-box {
+  background: rgba(16, 185, 129, 0.2);
+  color: var(--color-primary-300);
+}
+
+.metric-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+}
+
+.metric-card__label {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  color: var(--color-neutral-500);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.metric-card__icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-50);
+  color: var(--color-primary-700);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.metric-card__value-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.metric-card__big-value {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  font-weight: var(--weight-extrabold);
+  color: var(--color-neutral-900);
+  line-height: 1;
+}
+
+.metric-card__unit {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-500);
+  font-weight: var(--weight-medium);
+}
+
+.metric-card__footer {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-500);
+}
+
+/* Layout */
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 1.4fr 0.6fr;
+  gap: var(--space-8);
+  align-items: flex-start;
+}
+
+.dashboard-main-col,
+.dashboard-side-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.dashboard-section-card {
+  padding: var(--space-6);
+  background: var(--color-white);
+}
+
+.dashboard-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.dashboard-section-title {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  color: var(--color-neutral-900);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Action Required Card */
+.action-required-card {
+  padding: var(--space-6);
+  border: 2px solid #FCD34D;
+  background: #FFFDF5;
+}
+
+.action-required-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.action-required-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.action-required-title h3 {
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  color: #78350F;
+}
+
+.pending-incoming-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.pending-incoming-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-3);
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid #FDE68A;
+}
+
+.pending-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.pending-info {
+  flex: 1;
+  font-size: var(--text-sm);
+}
+
+.pending-msg {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-600);
+  font-style: italic;
+  margin: 2px 0;
+}
+
+.pending-sub {
+  display: block;
+  font-size: 11px;
+  color: var(--color-neutral-400);
+}
+
+.pending-actions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+/* Active Sessions */
+.active-sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.active-session-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4);
+  background: var(--color-primary-25);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-primary-100);
+}
+
+.active-session-info h4 {
+  font-size: var(--text-base);
+  margin: var(--space-1) 0 2px;
+}
+
+.active-session-info p {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-600);
+}
+
+/* Recent Table */
+.recent-exchanges-table-wrap {
+  overflow-x: auto;
+}
+
+.recent-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  text-align: left;
+}
+
+.recent-table th {
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--color-neutral-400);
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--color-neutral-200);
+}
+
+.recent-table td {
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-neutral-100);
+}
+
+/* Mini Skills List */
+.my-skills-mini-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.mini-skill-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-neutral-100);
+}
+
+.mini-skill-row:last-child {
+  border-bottom: none;
+}
+
+.mini-skill-img {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+}
+
+.mini-skill-title {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--color-neutral-900);
+  display: block;
+}
+
+.mini-skill-title:hover {
+  color: var(--color-primary-700);
+}
+
+.mini-skill-badges {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: 2px;
+}
+
+.mini-skill-cat {
+  font-size: 11px;
+  color: var(--color-neutral-500);
+}
+
+/* Trust Summary */
+.trust-summary-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.trust-summary-text {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-600);
+  margin-bottom: var(--space-3);
+}
+
+.trust-points {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-700);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  line-height: var(--leading-relaxed);
+}
+
+@media (max-width: 1024px) {
+  .dashboard-metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pending-incoming-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .active-session-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+}
